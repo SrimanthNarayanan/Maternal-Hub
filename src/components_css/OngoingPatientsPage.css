@@ -1,0 +1,350 @@
+/* OngoingPatientsPage.css */
+.ongoingpatients-page {
+padding: 60px 80px;
+  max-width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background-color: #F0F6FB;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.ongoingpatients-page h2 {
+  color: #1f2937;
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* ===== CACHE STATUS ===== */
+.ongoingpatients-page .cache-status {
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.ongoingpatients-page .cache-status.loading {
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeaa7;
+}
+
+.ongoingpatients-page .cache-status.ready {
+  background: #d1ecf1;
+  color: #0c5460;
+  border: 1px solid #bee5eb;
+}
+
+.ongoingpatients-page .cache-status.error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.ongoingpatients-page .status-loading,
+.ongoingpatients-page .status-ready,
+.ongoingpatients-page .status-error {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ===== TOP SECTIONS LAYOUT ===== */
+.ongoingpatients-page .top-sections {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 30px;
+  align-items: start;
+}
+
+/* Filter and Patient Info Sections */
+.ongoingpatients-page .filters-sections,
+.ongoingpatients-page .patient-info-sections {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e1e8ed;
+  height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+}
+
+.ongoingpatients-page .filters-sections:hover,
+.ongoingpatients-page .patient-info-sections:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* Headings inside sections */
+.ongoingpatients-page .filters-sections h3,
+.ongoingpatients-page .patient-info-sections h3 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: #1f2937;
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  letter-spacing: 0.3px;
+}
+
+/* ===== FILTER STYLING ===== */
+.ongoingpatients-page .filters-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  flex: 1;
+  justify-content: center;
+}
+.ongoingpatients-page .filter-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+  justify-content: center;
+}
+
+.ongoingpatients-page .filter-items label {
+  font-weight: 600;
+  color: #1f2937;
+  font-size: 14px;
+}
+
+/* React Select Custom Styling */
+.ongoingpatients-page .filter-items .css-b62m3t-container {
+  width: 100%;
+}
+
+.ongoingpatients-page .filter-items .css-13cymwt-control,
+.ongoingpatients-page .filter-items .css-t3ipsp-control {
+  padding: 8px 12px;
+  border: 1px solid #e1e8ed;
+  border-radius: 8px;
+  background-color: #f9fafb;
+  font-size: 15px;
+  color: #1f2937;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  min-height: 44px;
+}
+
+.ongoingpatients-page .filter-items .css-t3ipsp-control {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+}
+
+.ongoingpatients-page .filter-items .css-1u9des2-indicatorSeparator {
+  background-color: #e1e8ed;
+}
+
+.ongoingpatients-page .filter-items .css-1xc3v61-indicatorContainer {
+  color: #6b7280;
+}
+
+.ongoingpatients-page .filter-items .css-1xc3v61-indicatorContainer:hover {
+  color: #374151;
+}
+
+/* ===== PATIENT INFO CARD ===== */
+.ongoingpatients-page .basic-info-cards {
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 16px 20px;
+  border: 1px solid #e5e7eb;
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* Grid layout for labels and values */
+.ongoingpatients-page .info-grids {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 25px;
+  row-gap: 14px;
+}
+
+/* Each info row */
+.ongoingpatients-page .info-items {
+  display: flex;
+  flex-direction: column;
+  padding: 6px 0;
+}
+
+/* Label styling */
+.ongoingpatients-page .info-items label {
+  font-weight: 600;
+  color: #6b7280;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+/* Value styling */
+.ongoingpatients-page .info-items span {
+  color: #111827;
+  font-size: 15px;
+  font-weight: 500;
+  background-color: #f3f4f6;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+}
+
+/* Scrollbar styling */
+.ongoingpatients-page .basic-info-cards::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ongoingpatients-page .basic-info-cards::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 4px;
+}
+
+.ongoingpatients-page .basic-info-cards::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+
+
+
+
+/* ===== LOADING & ERROR STATES ===== */
+.ongoingpatients-page .loading-section {
+  text-align: center;
+  padding: 40px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.ongoingpatients-page .loading-section p {
+  margin: 15px 0 0 0;
+  color: #6b7280;
+}
+
+.ongoingpatients-page .error-message {
+  background: #fef2f2;
+  color: #dc2626;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border-left: 4px solid #dc2626;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+.ongoingpatients-page .empty-states {
+  text-align: center;
+  padding: 40px;
+  color: #6b7280;
+  background: #F0F6FB;
+  border-radius: 10px;
+  margin: 20px 0;
+  border: 1px solid #04163a;
+}
+
+/* ===== DASHBOARD SECTION ===== */
+.ongoingpatients-page .dashboard-sections {
+  margin-top: 20px;
+}
+
+/* ===== SPINNERS ===== */
+.ongoingpatients-page .spinner {
+  border: 2px solid #f3f3f3;
+  border-top: 2px solid #4f46e5;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  animation: spin 1s linear infinite;
+}
+
+.ongoingpatients-page .spinner.small {
+  width: 14px;
+  height: 14px;
+}
+
+.ongoingpatients-page .loading-spinner {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #4f46e5;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 15px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+  .ongoingpatients-page .top-sections {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .ongoingpatients-page .filters-sections,
+  .ongoingpatients-page .patient-info-sections {
+    padding: 20px;
+    height: auto;
+    min-height: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ongoingpatients-page .top-sections {
+    gap: 15px;
+  }
+  
+  .ongoingpatients-page .filters-sections,
+  .ongoingpatients-page .patient-info-sections {
+    padding: 15px;
+    min-height: 250px;
+  }
+  
+  .ongoingpatients-page .info-grids {
+    grid-template-columns: 1fr;
+  }
+  
+  .ongoingpatients-page .info-items {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+  
+  .ongoingpatients-page .info-items span {
+    text-align: left;
+    max-width: 100%;
+  }
+  
+  .ongoingpatients-page h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ongoingpatients-page {
+    padding: 15px;
+  }
+  
+  .ongoingpatients-page .filters-sections,
+  .ongoingpatients-page .patient-info-sections {
+    padding: 12px;
+  }
+  
+  .ongoingpatients-page .basic-info-cards {
+    padding: 12px 15px;
+  }
+}

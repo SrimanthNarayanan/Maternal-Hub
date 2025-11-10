@@ -1,0 +1,348 @@
+.dashboard {
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  color: #2c3e50;
+  font-size: 2.5rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.dashboard-header h2 {
+  color: #7f8c8d;
+  font-size: 1.5rem;
+  margin: 10px 0 0 0;
+  font-weight: 400;
+}
+
+/* Top KPI Row */
+.top-kpi {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.divider {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #bdc3c7, transparent);
+  margin: 30px 0;
+}
+
+/* Charts Grid */
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.chart-container {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e1e8ed;
+}
+
+/* Mini KPI Row inside charts */
+.kpi-mini-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+/* Additional KPIs */
+.additional-kpis {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  grid-column: 1 / -1;
+}
+
+/* Health Indicators */
+.health-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 15px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.health-indicator.good {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.health-indicator.warning {
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeaa7;
+}
+
+.health-indicator.danger {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.health-indicator.unknown {
+  background: #e2e3e5;
+  color: #383d41;
+  border: 1px solid #d6d8db;
+}
+
+.indicator-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.health-indicator.good .indicator-dot {
+  background: #28a745;
+}
+
+.health-indicator.warning .indicator-dot {
+  background: #ffc107;
+}
+
+.health-indicator.danger .indicator-dot {
+  background: #dc3545;
+}
+
+.health-indicator.unknown .indicator-dot {
+  background: #6c757d;
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .top-kpi {
+    grid-template-columns: 1fr;
+  }
+  
+  .additional-kpis {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 10px;
+  }
+  
+  .kpi-mini-row {
+    grid-template-columns: 1fr;
+  }
+}
+/* ==============================
+   🧠 Health Summary Section
+============================== */
+
+.health-summary {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 20px 24px;
+  margin: 20px 0;
+  transition: all 0.3s ease;
+}
+
+.health-summary:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.health-summary h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.health-summary ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.health-summary li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f1f1f1;
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+.health-summary li:last-child {
+  border-bottom: none;
+}
+
+.health-summary li span {
+  font-weight: 500;
+}
+
+/* ========== Status Colors ========== */
+.health-summary li.good span {
+  color: #16a34a; /* green */
+}
+
+.health-summary li.warning span {
+  color: #facc15; /* yellow */
+}
+
+.health-summary li.danger span {
+  color: #dc2626; /* red */
+}
+
+.health-summary li.unknown span {
+  color: #6b7280; /* gray */
+}
+
+/* ==============================
+   Dashboard Loading State
+============================== */
+.dashboard-loading-state {
+  text-align: center;
+  margin-top: 60px;
+  color: #374151;
+}
+
+.dashboard-loading-state .loading-spinner {
+  border: 4px solid #f3f4f6;
+  border-top: 4px solid #3b82f6;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 16px auto;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* ==============================
+   🧠 Health Summary Section
+============================== */
+
+.health-summary {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 20px 24px;
+  margin: 20px 0;
+  transition: all 0.3s ease;
+}
+
+.health-summary:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.health-summary h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.health-summary ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.health-summary li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f1f1f1;
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+.health-summary li:last-child {
+  border-bottom: none;
+}
+
+.health-summary li span {
+  font-weight: 500;
+}
+
+/* ========== Status Colors ========== */
+.health-summary li.good span {
+  color: #16a34a; /* green */
+}
+
+.health-summary li.warning span {
+  color: #facc15; /* yellow */
+}
+
+.health-summary li.danger span {
+  color: #dc2626; /* red */
+}
+
+.health-summary li.unknown span {
+  color: #6b7280; /* gray */
+}
+
+/* ==============================
+   Dashboard Loading State
+============================== */
+.dashboard-loading-state {
+  text-align: center;
+  margin-top: 60px;
+  color: #374151;
+}
+
+.dashboard-loading-state .loading-spinner {
+  border: 4px solid #f3f4f6;
+  border-top: 4px solid #3b82f6;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 16px auto;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

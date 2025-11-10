@@ -1,0 +1,98 @@
+.probability-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+  padding: 18px 22px;
+  border-left: 5px solid #3b82f6;
+  transition: all 0.25s ease;
+  margin-top: 40px;
+  border-right: 1px solid #000000;
+}
+
+.probability-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+}
+
+.prob-card-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.prob-bar-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.prob-bar-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.prob-bar-label {
+  font-size: 13px;
+  color: #4b5563;
+  font-weight: 500;
+}
+
+.prob-bar-track {
+  background: #f3f4f6;
+  height: 12px;
+  border-radius: 6px;
+  overflow: hidden;
+  position: relative;
+}
+
+.prob-bar-fill {
+  height: 100%;
+  border-radius: 6px;
+  position: relative;
+  transition: width 0.8s ease;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 8px;
+}
+
+.prob-bar-percent {
+  font-size: 12px;
+  color: #e0e2e3;
+  font-weight: 600;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+  font-weight: bold;
+}
+
+/* 🧠 Animated entry */
+.prob-bar-fill {
+  animation: growBar 1s ease-out forwards;
+}
+
+@keyframes growBar {
+  from {
+    width: 0;
+  }
+  to {
+    width: var(--bar-width);
+  }
+}
+
+/* 🧩 Compact layout for side-by-side charts */
+.chart-container .probability-card {
+  margin-bottom: 0;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .probability-card {
+    padding: 14px 16px;
+  }
+  .prob-card-title {
+    font-size: 14px;
+  }
+}
