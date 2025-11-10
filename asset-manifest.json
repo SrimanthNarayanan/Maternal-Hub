@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Maternal-Hub/static/css/main.ed1cb997.css",
+    "main.js": "/Maternal-Hub/static/js/main.58202bc3.js",
+    "static/js/453.871f3200.chunk.js": "/Maternal-Hub/static/js/453.871f3200.chunk.js",
+    "index.html": "/Maternal-Hub/index.html",
+    "main.ed1cb997.css.map": "/Maternal-Hub/static/css/main.ed1cb997.css.map",
+    "main.58202bc3.js.map": "/Maternal-Hub/static/js/main.58202bc3.js.map",
+    "453.871f3200.chunk.js.map": "/Maternal-Hub/static/js/453.871f3200.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ed1cb997.css",
+    "static/js/main.58202bc3.js"
+  ]
+}
